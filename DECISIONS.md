@@ -119,3 +119,23 @@ which, and `REUSE.toml` maps each file to its licence.
 
 **Tankun's words.** Tankun: "What abt other license? Like CC BY" Asked "Keep zlib for all of it?", the owner chose: "Nope, CC BY 4.0
 too"
+
+## D7. Saeng is a menu bar app
+
+2026-12-26.
+
+**Chosen.** Saeng is a small icon in the menu bar, with no icon in the Dock and no window of its own.
+
+- **Its menu** has choosing a picture or video, the HDR glow on or off, pausing, opening at login, and quitting.
+- **A file dropped on the icon** becomes the wallpaper.
+- **The first time it's opened,** it shows a small window to drop a file on, so that nobody thinks nothing happened.
+
+**Not decided.** The icon, and the menu's exact words.
+
+**Weighed.**
+- An ordinary app with a Dock icon and a window, such as a gallery of wallpapers. It can still come later.
+- The costs: menu bar icons can disappear behind the notch when there are many, and an app with no window is easy to lose.
+
+**Why this won.** A wallpaper is set once and then forgotten for weeks, so its app should stay out of the way.
+
+**Tankun's words.** Asked "A menu bar app, with a drop window the first time?", the owner chose: "Y"
