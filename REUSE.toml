@@ -1,0 +1,14 @@
+version = 1
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Tankun Sriket"
+SPDX-License-Identifier = "Zlib"
+
+# The text of the Markdown files; the code samples in them are under zlib.
+[[annotations]]
+path = "**.md"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Tankun Sriket"
+SPDX-License-Identifier = "CC-BY-4.0 AND Zlib"

@@ -96,3 +96,25 @@ in the source.
 **Tankun's words.** Tankun: ""Must not keep your name in the code"
 That's the point. I want a license where they don't have to say anything, but they can't say they made this part" Asked "zlib, where the
 only thing they keep is that text in the source?", the owner chose: "Y, use zlib"
+
+(Changed by D6: the text of the Markdown files is under CC BY 4.0.)
+
+## D6. The text of Saeng's Markdown files is under CC BY 4.0
+
+2026-12-26.
+
+**Chosen.** The code stays under zlib (D5), code samples inside the Markdown files included. The text of the Markdown files, as the README
+and these decisions, is under CC BY 4.0 (`LICENSE-CC-BY-4.0`): anyone can use it for anything, with credit. The README says which is
+which, and `REUSE.toml` maps each file to its licence.
+
+**Not decided.** Which licence covers the app's icon and other pictures, once there are any.
+
+**Weighed.**
+- zlib for all of it, as D5 had it and the design session recommended: one licence, and the same rule everywhere, that nobody has to
+  credit anyone.
+- CC BY for the code as well. Creative Commons itself says not to use its licences for software.
+
+**Why this won.** It's what Lohk and Friend do for their text (Friend D36), and Tankun wants it for Saeng too.
+
+**Tankun's words.** Tankun: "What abt other license? Like CC BY" Asked "Keep zlib for all of it?", the owner chose: "Nope, CC BY 4.0
+too"
