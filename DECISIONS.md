@@ -63,7 +63,7 @@ from that frame when the desktop can be seen again, with no black flash and no s
 
 **Chosen.** The app is called **Saeng**, from แสง, the Thai word for light, and its source is open.
 
-**Not decided.** The licence. When its repository goes on GitHub.
+**Not decided.** The licence. (Settled by D5.) When its repository goes on GitHub.
 
 **Weighed.**
 - Backlit, which the design session thought of first: light, behind things. The Mac App Store already has a "Backlit!".
@@ -74,3 +74,25 @@ the name.
 
 **Tankun's words.** Asked "Call it Saeng?", the owner chose: "Yes. open-sourced. Does MIT0 support adding mods? Like "don't claim to be
 owner""
+
+## D5. Saeng's licence is zlib
+
+2026-12-26.
+
+**Chosen.** Everything in Saeng's repository is under the zlib licence (`LICENSE`). Anyone can use, change and sell it without crediting
+anyone. They can't claim they wrote the original, a changed version of the source has to say it's changed, and the licence's text stays
+in the source.
+
+**Weighed.**
+- MIT-0, which Tankun asked about first. It asks for nothing, but it also says nothing about claiming someone else's work.
+- MIT. Its notice has to go with every copy, the finished app included.
+- zlib without the rule that its text stays in the source, which is closest to what Tankun described. It would be a homemade licence,
+  which companies avoid, and once the text is gone, the next person can't know whose work it is.
+- Lohk's and Friend's three licences. Those are languages that companies build on, and this is one app.
+- The cost: someone can rename Saeng and sell it, as long as they don't say they wrote it.
+
+**Why this won.** Tankun wants people to be free to say nothing, but not to say they made it. zlib's first rule says that outright.
+
+**Tankun's words.** Tankun: ""Must not keep your name in the code"
+That's the point. I want a license where they don't have to say anything, but they can't say they made this part" Asked "zlib, where the
+only thing they keep is that text in the source?", the owner chose: "Y, use zlib"
