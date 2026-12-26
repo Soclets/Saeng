@@ -63,7 +63,8 @@ from that frame when the desktop can be seen again, with no black flash and no s
 
 **Chosen.** The app is called **Saeng**, from แสง, the Thai word for light, and its source is open.
 
-**Not decided.** The licence. (Settled by D5.) When its repository goes on GitHub.
+**Not decided.** The licence. (Settled by D5.) When its repository goes on GitHub. (Settled on 2026-12-26: it's `Soclets/Saeng`, public from the
+start.)
 
 **Weighed.**
 - Backlit, which the design session thought of first: light, behind things. The Mac App Store already has a "Backlit!".
